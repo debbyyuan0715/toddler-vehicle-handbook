@@ -1,4 +1,4 @@
-# 小車迷選物手冊 — static site v1
+# 林本丸選物手冊 — static site v1
 
 Python-3-stdlib static generator. No dependencies, no network calls, nothing deployed.
 
