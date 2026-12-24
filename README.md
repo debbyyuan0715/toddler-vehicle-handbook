@@ -6,7 +6,7 @@ Python-3-stdlib static generator. No dependencies, no network calls, nothing dep
 niche-site-parenting/
 ├── site.json            site name, categories, base_path, affiliate placeholders
 ├── build.py             generator (build / --prod / new / next / check)
-├── assets/              style.css, calc.js (unused on this site; kept so the generator stays identical)
+├── assets/              style.css, calc.js, and picture-books/<slug>/ static samples
 ├── content/
 │   ├── PLAN.md          30-page plan; status column todo/done
 │   └── <category>/<slug>.md   one file per page

@@ -188,7 +188,14 @@ def build(prod=False):
         shutil.rmtree(OUT)
     (OUT / "assets").mkdir(parents=True)
     for f in (ROOT / "assets").iterdir():
-        shutil.copy(f, OUT / "assets" / f.name)
+        if f.is_file():
+            shutil.copy(f, OUT / "assets" / f.name)
+
+    # Static picture-book samples live under assets/picture-books/<slug>/
+    # and are published at /picture-books/<slug>/ (not under /assets/).
+    src_books = ROOT / "assets" / "picture-books"
+    if src_books.is_dir():
+        shutil.copytree(src_books, OUT / "picture-books")
 
     def li(p):
         return f'<li><a href="{href(p["category"]+"/"+p["slug"]+"/")}">{html.escape(p["title"])}</a><small>{html.escape(p["description"])}</small></li>'
@@ -237,6 +244,10 @@ def build(prod=False):
         sm_parts.append(url_el(f"c/{k}/", max(p["updated"] for p in cat_pages)))
     for p in pages:
         sm_parts.append(url_el(f'{p["category"]}/{p["slug"]}/', p["updated"]))
+    books_out = OUT / "picture-books"
+    if books_out.is_dir():
+        for book in sorted(p for p in books_out.iterdir() if (p / "index.html").is_file()):
+            sm_parts.append(url_el(f"picture-books/{book.name}/", home_last))
     sm = "".join(sm_parts)
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>'
