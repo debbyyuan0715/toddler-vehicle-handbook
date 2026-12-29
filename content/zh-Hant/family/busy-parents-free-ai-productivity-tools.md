@@ -2,6 +2,7 @@
 title: 忙碌爸媽每天省時間的 40 個免費 AI 工具：抓忘記退訂的帳單、協調家務行程、整理育兒文件
 slug: busy-parents-free-ai-productivity-tools
 category: family
+lang: zh-Hant
 description: 整理 40 個免費 AI 工具，幫雙薪爸媽找出忘記取消的 App 與訂閱帳單、協調家務待辦與接送行程，並在自己電腦上整理育兒紀錄與帳單文件。
 updated: 2026-12-25
 affiliate:
@@ -331,5 +332,5 @@ sources:
 
 ## 延伸閱讀
 
-- [3 歲以下車車玩具的小零件與窒息風險](https://debbyyuan0715.github.io/toddler-vehicle-handbook/safety/small-parts-choking-vehicle-toys/)
-- [中文・Bahasa Indonesia 雙語繪本樣張：龜兔賽跑](https://debbyyuan0715.github.io/toddler-vehicle-handbook/picture-books/tortoise-hare-zh-id/)
+- [3 歲以下車車玩具的小零件與窒息風險](/safety/small-parts-choking-vehicle-toys/)
+- [中文・Bahasa Indonesia 雙語繪本樣張：龜兔賽跑](/picture-books/tortoise-hare-zh-id/)

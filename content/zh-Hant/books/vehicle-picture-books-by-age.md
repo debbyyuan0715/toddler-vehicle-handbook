@@ -2,6 +2,7 @@
 title: 1 到 3 歲車車繪本怎麼按年齡挑：先硬頁、再看工作過程
 slug: vehicle-picture-books-by-age
 category: books
+lang: zh-Hant
 description: 國健署鼓勵越早親子共讀越好。1 歲先選耐咬的硬頁認知書；故事繪本的「適讀年齡」常標得比孩子開始指認挖土機的時間晚，把它當參考不是門檻。
 updated: 2026-12-06
 affiliate: shopee

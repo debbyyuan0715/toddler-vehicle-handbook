@@ -1,0 +1,73 @@
+{
+  "html_lang": "id",
+  "native_name": "Bahasa Indonesia",
+  "name": "Buku Panduan Pilihan Lin Benwan",
+  "tagline": "Untuk orang dewasa yang punya anak usia 0 sampai 3 tahun: kenali tanda aman, cek ukuran onderdil kecil, dan pilih buku bergambar kendaraan sesuai usia. Setiap halaman mencantumkan sumber yang bisa dicek.",
+  "categories": {
+    "safety": {
+      "name": "Keamanan dan tanda",
+      "desc": "BSMI, tanda mainan ST, onderdil kecil, dan risiko tersedak"
+    },
+    "books": {
+      "name": "Buku bergambar kendaraan",
+      "desc": "Buku papan tebal dan buku cerita, dipilih menurut usia, bukan daftar peringkat"
+    },
+    "toys": {
+      "name": "Mainan kendaraan",
+      "desc": "Cara memilih ekskavator, kereta, dan mainan tunggang menurut usia dan bentuknya"
+    },
+    "daycare": {
+      "name": "Penitipan dan pengasuhan",
+      "desc": "Penitipan umum, penitipan kuasi-publik, barang bawaan, dan subsidi pengasuhan"
+    },
+    "family": {
+      "name": "Keseharian keluarga",
+      "desc": "Tagihan, pekerjaan rumah, jadwal, dan berkas untuk orang tua yang sibuk"
+    }
+  },
+  "affiliates": {
+    "shopee": {
+      "label": "Shopee (Taiwan)",
+      "note": "TODO: tempel tautan afiliasi setelah mendaftar program Shopee"
+    }
+  },
+  "ui": {
+    "home": "Beranda",
+    "related": "Tulisan lain di bagian ini",
+    "sources": "Sumber",
+    "updated": "Diperbarui",
+    "read": "Dibaca",
+    "label_sep": ": ",
+    "read_wrap_before": " (",
+    "read_wrap_after": ")",
+    "latest": "Halaman terbaru",
+    "picture_books": "Contoh buku bergambar",
+    "not_found_title": "Halaman tidak ditemukan",
+    "not_found_heading": "Halaman ini tidak ada",
+    "back_home": "Kembali ke beranda",
+    "lang_switch": "Bahasa",
+    "footer_disclaimer": "Situs ini merangkum informasi publik sebagai bahan bacaan. Ini <strong>bukan nasihat medis, hukum, atau sengketa konsumen untuk kasus Anda</strong>. Aturan keamanan mainan, tanda, dan subsidi pengasuhan sering berubah. Mohon ikuti pengumuman terbaru dari Biro Standar, Metrologi, dan Inspeksi Taiwan, Kementerian Kesehatan dan Kesejahteraan, serta pemerintah daerah. Setiap halaman mencantumkan sumber dan tanggal dibaca.",
+    "footer_affiliate": "Pengungkapan tautan afiliasi: jika sebuah halaman menampilkan tautan mitra, situs ini mungkin mendapat komisi saat Anda membeli lewat tautan itu. Harga yang Anda bayar tidak naik.",
+    "affil_go": "Lihat di sini",
+    "affil_note": "Tautan mitra: jika Anda belanja lewat tautan ini, situs ini mungkin mendapat komisi.",
+    "affil_placeholder": "kotak ini disembunyikan saat build --prod",
+    "calc_title": "Rupiah → dolar Taiwan baru",
+    "calc_amount": "Jumlah (IDR)",
+    "calc_amount_ph": "misalnya 4011616",
+    "calc_rate": "Kurs (1 IDR = ? TWD; silakan isi kurs hari ini sendiri)",
+    "calc_rate_ph": "misalnya 0.002",
+    "calc_empty": "Masukkan jumlah rupiah dan kursnya"
+  },
+  "picture_book": {
+    "title": "Kelinci dan Kura-kura",
+    "subtitle": "龜兔賽跑",
+    "description": "Contoh buku bergambar dwibahasa Mandarin dan Indonesia: Kelinci dan Kura-kura, sampul plus 5 halaman.",
+    "intro": "Contoh buku bergambar Mandarin dan Bahasa Indonesia (sampul plus 5 halaman cerita). Gambar dan PDF dipakai bersama oleh kelima bahasa, jadi berkas gambar besar tidak disalin ulang.",
+    "download": "Unduh contoh PDF",
+    "cover": "Sampul",
+    "cover_alt": "Sampul: Kelinci dan Kura-kura / 龜兔賽跑",
+    "page": "Halaman {n}",
+    "back": "← Buku Panduan Pilihan Lin Benwan",
+    "shared_note": "Kalimat cerita tercetak di dalam gambar, dalam bahasa Mandarin dan Indonesia. Catatan di halaman ini mengikuti bahasa yang Anda pilih."
+  }
+}

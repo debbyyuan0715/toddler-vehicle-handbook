@@ -1,37 +1,20 @@
 {
-  "name": "林本丸選物手冊",
-  "tagline": "給家有 0~3 歲寶貝的大人：認安全標章、看小零件尺寸、按年齡挑車車繪本，每一頁都附可查證的來源",
-  "lang": "zh-Hant",
+  "default_lang": "zh-Hant",
+  "languages": ["zh-Hant", "en", "id", "ja", "pt-BR"],
   "base_path": "/toddler-vehicle-handbook",
   "site_url": "https://debbyyuan0715.github.io",
   "show_placeholders": true,
-  "categories": {
-    "safety": {
-      "name": "安全與標章",
-      "desc": "BSMI、ST安全玩具、小零件與誤吞風險"
-    },
-    "books": {
-      "name": "車車繪本",
-      "desc": "硬頁書與故事繪本，按年齡挑、不靠排行榜"
-    },
-    "toys": {
-      "name": "車車玩具",
-      "desc": "挖土機、火車、騎乘玩具怎麼依年齡與結構來選"
-    },
-    "daycare": {
-      "name": "公托與托育",
-      "desc": "公托、準公共、準備物品與托育補助"
-    },
-    "family": {
-      "name": "家庭日常",
-      "desc": "忙碌爸媽的帳單、家務、行程與文件整理"
+  "categories": ["safety", "books", "toys", "daycare", "family"],
+  "picture_books": [
+    {
+      "slug": "tortoise-hare-zh-id",
+      "pages": 5,
+      "updated": "2026-12-24"
     }
-  },
+  ],
   "affiliates": {
     "shopee": {
-      "label": "蝦皮購物（台灣）",
-      "url": "",
-      "note": "TODO: 申請蝦皮分潤計畫後貼上分潤連結"
+      "url": ""
     }
   }
 }

@@ -1,0 +1,73 @@
+{
+  "html_lang": "zh-Hant",
+  "native_name": "繁體中文",
+  "name": "林本丸選物手冊",
+  "tagline": "給家有 0~3 歲寶貝的大人：認安全標章、看小零件尺寸、按年齡挑車車繪本，每一頁都附可查證的來源",
+  "categories": {
+    "safety": {
+      "name": "安全與標章",
+      "desc": "BSMI、ST安全玩具、小零件與誤吞風險"
+    },
+    "books": {
+      "name": "車車繪本",
+      "desc": "硬頁書與故事繪本，按年齡挑、不靠排行榜"
+    },
+    "toys": {
+      "name": "車車玩具",
+      "desc": "挖土機、火車、騎乘玩具怎麼依年齡與結構來選"
+    },
+    "daycare": {
+      "name": "公托與托育",
+      "desc": "公托、準公共、準備物品與托育補助"
+    },
+    "family": {
+      "name": "家庭日常",
+      "desc": "忙碌爸媽的帳單、家務、行程與文件整理"
+    }
+  },
+  "affiliates": {
+    "shopee": {
+      "label": "蝦皮購物（台灣）",
+      "note": "TODO: 申請蝦皮分潤計畫後貼上分潤連結"
+    }
+  },
+  "ui": {
+    "home": "首頁",
+    "related": "同類文章",
+    "sources": "資料來源",
+    "updated": "更新",
+    "read": "讀取",
+    "label_sep": "：",
+    "read_wrap_before": "（",
+    "read_wrap_after": "）",
+    "latest": "最新文章",
+    "picture_books": "繪本樣張",
+    "not_found_title": "找不到頁面",
+    "not_found_heading": "找不到這一頁",
+    "back_home": "回首頁",
+    "lang_switch": "語言",
+    "footer_disclaimer": "本站整理公開資料供參考，<strong>不是醫療、法律或消費爭議的個別意見</strong>。玩具安全標準、標章規則與托育補助常變動，請以經濟部標準檢驗局、衛生福利部及各縣市公告為準；每頁底部列出資料來源與讀取日期。",
+    "footer_affiliate": "聯盟連結揭露：若頁面出現合作連結，您透過連結購買時本站可能獲得佣金，不會增加您的費用。",
+    "affil_go": "前往查看",
+    "affil_note": "合作連結：您透過此連結消費，本站可能獲得佣金。",
+    "affil_placeholder": "--prod 建置時此框會自動隱藏",
+    "calc_title": "印尼盾 → 新台幣試算",
+    "calc_amount": "金額（IDR）",
+    "calc_amount_ph": "例如 4011616",
+    "calc_rate": "匯率（1 IDR = ? TWD，請自行填入當日牌告匯率）",
+    "calc_rate_ph": "例如 0.002",
+    "calc_empty": "請輸入印尼盾金額與匯率"
+  },
+  "picture_book": {
+    "title": "龜兔賽跑",
+    "subtitle": "Kelinci dan Kura-kura",
+    "description": "中文＋印尼文雙語繪本樣張：龜兔賽跑 / Kelinci dan Kura-kura，封面＋5 頁。",
+    "intro": "中文・Bahasa Indonesia 雙語繪本樣張（封面＋5 頁故事）。圖檔與 PDF 五種語言共用，不另存一套大圖。",
+    "download": "下載 PDF 樣張",
+    "cover": "封面",
+    "cover_alt": "封面：龜兔賽跑 / Kelinci dan Kura-kura",
+    "page": "第 {n} 頁",
+    "back": "← 林本丸選物手冊",
+    "shared_note": "故事頁上的文字印在圖裡，維持原本的中文與印尼文；這一頁的說明會跟著你選的語言。"
+  }
+}
