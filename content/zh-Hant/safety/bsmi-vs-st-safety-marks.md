@@ -2,6 +2,7 @@
 title: 台灣買幼兒玩具，BSMI、台灣 ST、日本 ST 到底看哪個？
 slug: bsmi-vs-st-safety-marks
 category: safety
+lang: zh-Hant
 description: 在台灣販售的 14 歲以下玩具，依法要有商品檢驗標識。台灣「ST安全玩具」是自願性標章，不能取代它，也和日本 ST 不是同一套。
 updated: 2026-12-06
 affiliate: shopee

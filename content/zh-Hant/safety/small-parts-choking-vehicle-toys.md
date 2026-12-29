@@ -2,6 +2,7 @@
 title: 3 歲以下車車玩具的小零件與窒息風險：尺寸怎麼看、輪子與電池蓋查什麼
 slug: small-parts-choking-vehicle-toys
 category: safety
+lang: zh-Hant
 description: 3 歲以下不要買能整顆塞進小零件測試筒、或輪子電池蓋一拉就掉的車。台灣標準局有選購提醒；測試筒的公開尺寸以美國 CPSC 為準。
 updated: 2026-12-06
 affiliate: shopee

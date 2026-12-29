@@ -1,7 +1,8 @@
 :root{--bg:#fafaf7;--fg:#1d2327;--muted:#5d6b73;--brand:#1a5f7a;--brand-d:#12485c;--line:#e2e5e0;--card:#fff;--warn:#fff6dd;--warn-b:#e5c76b}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Noto Sans TC","Noto Sans JP","PingFang TC","Hiragino Sans","Microsoft JhengHei","Yu Gothic",system-ui,sans-serif}
+html[lang="ja"] body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,sans-serif}
 a{color:var(--brand)}a:hover{color:var(--brand-d)}
 .wrap{max-width:760px;margin:0 auto;padding:0 18px}
 header.site{background:var(--brand);color:#fff}
@@ -9,6 +10,12 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 header.site a{color:#fff;text-decoration:none}
 .brand{font-weight:700;font-size:1.1rem}
 nav.top a{margin-left:14px;font-size:.92rem;opacity:.92}
+nav.langs{display:flex;flex-wrap:wrap;gap:8px;width:100%;padding-top:4px}
+nav.langs a{margin:0;padding:3px 10px;border:1px solid rgba(255,255,255,.45);border-radius:999px;font-size:.82rem;line-height:1.4;color:#fff}
+nav.langs a:hover{color:#fff;border-color:#fff}
+nav.langs a[aria-current="page"]{background:#fff;color:var(--brand);border-color:#fff}
+nav.langs a:focus-visible,header.site a:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+main a:focus-visible,footer a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 .hero{padding:36px 0 18px}
 .hero h1{font-size:1.75rem;line-height:1.35;margin:0 0 10px}
 .hero p{color:var(--muted);margin:0}
@@ -39,6 +46,12 @@ blockquote p{margin:4px 0}
 .affil small{color:var(--muted);display:block;margin-top:6px}
 .affil.placeholder{border:2px dashed #c0392b;background:#fff3f1}
 .affil.placeholder b{color:#c0392b}
+.btn{display:inline-block;padding:8px 14px;border-radius:999px;background:var(--brand);color:#fff;text-decoration:none}
+.btn:hover{color:#fff;background:var(--brand-d)}
+.picture-book figure{margin:0 0 28px}
+.picture-book img{width:100%;height:auto;display:block;border-radius:8px}
+.picture-book figcaption{color:var(--muted);font-size:.9rem;margin-top:4px}
+.picture-book h1 small{display:block;font-size:1rem;font-weight:500;color:var(--muted);margin-top:6px}
 .calc{margin:16px 0;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:10px}
 .calc label{display:block;margin:8px 0 2px;font-size:.9rem;color:var(--muted)}
 .calc input{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font-size:1rem}

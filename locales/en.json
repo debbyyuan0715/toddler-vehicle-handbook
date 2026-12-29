@@ -1,0 +1,73 @@
+{
+  "html_lang": "en",
+  "native_name": "English",
+  "name": "Lin Benwan Selection Handbook",
+  "tagline": "For grown-ups with a child aged 0 to 3: read safety marks, check small-part size, and pick vehicle picture books by age. Every page lists sources you can check.",
+  "categories": {
+    "safety": {
+      "name": "Safety and marks",
+      "desc": "BSMI, ST toy marks, small parts, and choking risk"
+    },
+    "books": {
+      "name": "Vehicle picture books",
+      "desc": "Board books and story books, chosen by age rather than by ranking lists"
+    },
+    "toys": {
+      "name": "Vehicle toys",
+      "desc": "How to choose diggers, trains, and ride-on toys by age and by how they are built"
+    },
+    "daycare": {
+      "name": "Daycare and childcare",
+      "desc": "Public daycare, quasi-public care, packing lists, and childcare subsidies"
+    },
+    "family": {
+      "name": "Family everyday life",
+      "desc": "Bills, chores, schedules, and papers for busy parents"
+    }
+  },
+  "affiliates": {
+    "shopee": {
+      "label": "Shopee (Taiwan)",
+      "note": "TODO: paste the affiliate link after applying to the Shopee programme"
+    }
+  },
+  "ui": {
+    "home": "Home",
+    "related": "More in this section",
+    "sources": "Sources",
+    "updated": "Updated",
+    "read": "Read",
+    "label_sep": ": ",
+    "read_wrap_before": " (",
+    "read_wrap_after": ")",
+    "latest": "Latest pages",
+    "picture_books": "Picture-book sample",
+    "not_found_title": "Page not found",
+    "not_found_heading": "This page is missing",
+    "back_home": "Back to home",
+    "lang_switch": "Language",
+    "footer_disclaimer": "This site gathers public information for reference. It is <strong>not personal medical, legal, or consumer-dispute advice</strong>. Toy safety rules, mark schemes, and childcare subsidies change. Please follow the latest notices from Taiwan’s Bureau of Standards, Metrology and Inspection, the Ministry of Health and Welfare, and local governments. Each page lists its sources and the date they were read.",
+    "footer_affiliate": "Affiliate disclosure: if a page shows a partner link, this site may earn a commission when you buy through it. The price you pay does not go up.",
+    "affil_go": "Take a look",
+    "affil_note": "Partner link: if you buy through this link, this site may earn a commission.",
+    "affil_placeholder": "this box is hidden in a --prod build",
+    "calc_title": "Indonesian rupiah → New Taiwan dollar",
+    "calc_amount": "Amount (IDR)",
+    "calc_amount_ph": "for example 4011616",
+    "calc_rate": "Rate (1 IDR = ? TWD; please type today’s posted rate yourself)",
+    "calc_rate_ph": "for example 0.002",
+    "calc_empty": "Please enter the rupiah amount and the rate"
+  },
+  "picture_book": {
+    "title": "The Tortoise and the Hare",
+    "subtitle": "Kelinci dan Kura-kura",
+    "description": "A Chinese and Indonesian picture-book sample: The Tortoise and the Hare, cover plus 5 story pages.",
+    "intro": "A Chinese and Bahasa Indonesia picture-book sample (cover plus 5 story pages). The pictures and PDF are shared by all five languages, so the large image files are stored only once.",
+    "download": "Download the PDF sample",
+    "cover": "Cover",
+    "cover_alt": "Cover: The Tortoise and the Hare / Kelinci dan Kura-kura",
+    "page": "Page {n}",
+    "back": "← Lin Benwan Selection Handbook",
+    "shared_note": "The story words are printed inside the pictures, in Chinese and Indonesian. The notes on this page follow the language you choose."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "html_lang": "pt-BR",
+  "native_name": "Português (Brasil)",
+  "name": "Manual de Escolhas Lin Benwan",
+  "tagline": "Para adultos com criança de 0 a 3 anos: ler selos de segurança, conferir o tamanho de peças pequenas e escolher livros ilustrados de veículos pela idade. Cada página traz fontes que dá para conferir.",
+  "categories": {
+    "safety": {
+      "name": "Segurança e selos",
+      "desc": "BSMI, selo ST, peças pequenas e risco de engasgo"
+    },
+    "books": {
+      "name": "Livros ilustrados de veículos",
+      "desc": "Livros cartonados e livros de história, escolhidos pela idade, sem lista de ranking"
+    },
+    "toys": {
+      "name": "Brinquedos de veículos",
+      "desc": "Como escolher escavadeira, trem e brinquedo de montar pela idade e pela construção"
+    },
+    "daycare": {
+      "name": "Creche e cuidado infantil",
+      "desc": "Creche pública, cuidado quase público, o que levar e auxílio-cuidado"
+    },
+    "family": {
+      "name": "Dia a dia da família",
+      "desc": "Contas, tarefas, horários e papéis para pais ocupados"
+    }
+  },
+  "affiliates": {
+    "shopee": {
+      "label": "Shopee (Taiwan)",
+      "note": "TODO: colar o link de afiliado depois de se inscrever no programa da Shopee"
+    }
+  },
+  "ui": {
+    "home": "Início",
+    "related": "Mais nesta seção",
+    "sources": "Fontes",
+    "updated": "Atualizado",
+    "read": "Lido em",
+    "label_sep": ": ",
+    "read_wrap_before": " (",
+    "read_wrap_after": ")",
+    "latest": "Páginas recentes",
+    "picture_books": "Amostra de livro ilustrado",
+    "not_found_title": "Página não encontrada",
+    "not_found_heading": "Esta página não existe",
+    "back_home": "Voltar ao início",
+    "lang_switch": "Idioma",
+    "footer_disclaimer": "Este site reúne informações públicas para consulta. <strong>Não é orientação médica, jurídica nem de conflito de consumo para o seu caso</strong>. Regras de segurança de brinquedos, selos e auxílios de cuidado infantil mudam. Siga os avisos mais recentes do Bureau of Standards, Metrology and Inspection de Taiwan, do Ministério da Saúde e Bem-Estar e dos governos locais. Cada página lista as fontes e a data em que foram lidas.",
+    "footer_affiliate": "Aviso de links de afiliado: se uma página mostrar um link de parceiro, este site pode receber comissão quando você compra por ele. O preço que você paga não aumenta.",
+    "affil_go": "Ver agora",
+    "affil_note": "Link de parceiro: se você comprar por este link, este site pode receber comissão.",
+    "affil_placeholder": "esta caixa some na build --prod",
+    "calc_title": "Rupia indonésia → dólar taiwanês",
+    "calc_amount": "Valor (IDR)",
+    "calc_amount_ph": "por exemplo 4011616",
+    "calc_rate": "Câmbio (1 IDR = ? TWD; digite você mesmo a taxa do dia)",
+    "calc_rate_ph": "por exemplo 0.002",
+    "calc_empty": "Digite o valor em rupias e a taxa"
+  },
+  "picture_book": {
+    "title": "A Lebre e a Tartaruga",
+    "subtitle": "Kelinci dan Kura-kura",
+    "description": "Amostra bilíngue em chinês e indonésio: A Lebre e a Tartaruga / Kelinci dan Kura-kura, capa mais 5 páginas.",
+    "intro": "Amostra de livro ilustrado em chinês e Bahasa Indonesia (capa mais 5 páginas da história). As figuras e o PDF são compartilhados pelos cinco idiomas, então os arquivos grandes de imagem ficam guardados uma vez só.",
+    "download": "Baixar a amostra em PDF",
+    "cover": "Capa",
+    "cover_alt": "Capa: A Lebre e a Tartaruga / Kelinci dan Kura-kura",
+    "page": "Página {n}",
+    "back": "← Manual de Escolhas Lin Benwan",
+    "shared_note": "As frases da história estão impressas dentro das figuras, em chinês e indonésio. As notas desta página acompanham o idioma que você escolher."
+  }
+}
